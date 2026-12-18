@@ -64,7 +64,7 @@ SELECT * FROM (VALUES
         9.2,
         '/sher-e-bombay-poster.jpg',
         'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=80',
-        'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+        'https://www.youtube.com/watch?v=iFkoP8y9648',
         'NOW_SHOWING',
         CURRENT_DATE - 3
     )
