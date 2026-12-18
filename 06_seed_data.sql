@@ -54,15 +54,15 @@ END $$;
 INSERT INTO catalog.movies (title, tagline, synopsis, genre, language, duration_minutes, certification, rating, poster_url, backdrop_url, trailer_url, status, release_date)
 SELECT * FROM (VALUES
     (
-        'Disco Gunda No. 420',
-        '100% Masala. 0% Logic. Full Paisa Vasool!',
-        'When small-time disco dancer Pappu Pager accidentally steals Don Kaalia''s lucky gold chain, he must team up with a kung-fu dhaba owner and a talking scooter to survive one crazy night in Chandni Chowk.',
-        'Masala Comedy / Action',
+        'Sher-e-Bombay',
+        'One Man. One City. Zero Mercy.',
+        'In 1978 Bombay, an honest dockyard mechanic named Vikram is framed by the underworld syndicate ruling Marine Drive. Armed with nothing but grit, loyalty, and a score to settle, he rises from the shadows to reclaim the city.',
+        'Action / Vintage Drama',
         'Hindi',
-        148,
+        156,
         'UA',
-        9.4,
-        '/disco-gunda-poster.jpg',
+        9.2,
+        '/sher-e-bombay-poster.jpg',
         'https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1400&q=80',
         'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
         'NOW_SHOWING',
